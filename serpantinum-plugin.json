@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "id": "serpantinum.icons",
+  "name": "@name",
+  "version": "1.0.0",
+  "description": "@description",
+  "authors": [
+    "ilyamiro"
+  ],
+  "license": "MIT",
+  "homepage": "https://github.com/ilyamiro/serpantinum-icons",
+  "tags": [
+    "icons",
+    "icon theme",
+    "folders",
+    "theme",
+    "appearance"
+  ],
+  "serpantinum": ">=2.8.3",
+  "api": 1,
+  "icon": "󰀻",
+  "i18n": "i18n",
+  "permissions": [
+    "exec",
+    "network"
+  ],
+  "programs": [
+    "python3",
+    {
+      "name": "gsettings",
+      "optional": true
+    },
+    {
+      "name": "dbus-send",
+      "optional": true
+    },
+    {
+      "name": "bsdtar",
+      "optional": true
+    },
+    {
+      "name": "7z",
+      "optional": true
+    },
+    {
+      "name": "7zz",
+      "optional": true
+    }
+  ],
+  "main": "Main.qml",
+  "contributes": {
+    "barModules": [
+      {
+        "id": "icons",
+        "name": "@name",
+        "icon": "󰀻",
+        "face": "BarIcons.qml"
+      }
+    ],
+    "popups": [
+      {
+        "id": "icons",
+        "file": "IconsPopup.qml",
+        "width": 1000,
+        "height": 620
+      }
+    ],
+    "launcher": [
+      {
+        "id": "open",
+        "name": "@name",
+        "file": "LauncherEntry.qml",
+        "global": true
+      }
+    ],
+    "menuItems": [
+      {
+        "id": "icons",
+        "name": "@name",
+        "icon": "󰀻",
+        "action": {
+          "popup": "icons"
+        }
+      }
+    ]
+  }
+}

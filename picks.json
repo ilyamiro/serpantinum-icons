@@ -1,0 +1,1928 @@
+[
+ {
+  "id": "papirus",
+  "title": "Papirus",
+  "author": "Papirus Development Team",
+  "license": "GPL-3.0",
+  "page": "https://github.com/PapirusDevelopmentTeam/papirus-icon-theme",
+  "preview": "papirus.png",
+  "keys": [
+   "browser",
+   "files",
+   "terminal",
+   "settings",
+   "mail",
+   "music",
+   "games",
+   "chat",
+   "graphics",
+   "code",
+   "folder",
+   "documents",
+   "downloads",
+   "songs",
+   "pictures",
+   "text",
+   "image",
+   "audio",
+   "video",
+   "archive"
+  ],
+  "variants": [
+   {
+    "title": "",
+    "size": 32278,
+    "url": "https://codeload.github.com/PapirusDevelopmentTeam/papirus-icon-theme/tar.gz/refs/tags/20260801",
+    "name": "papirus-icon-theme.tar.gz",
+    "tree256": "62547f4ed3092195518e7476652b7599e213606e1970a304ea8423c5807b390b",
+    "only": [
+     "Papirus",
+     "Papirus-Dark",
+     "Papirus-Light"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "tela",
+  "title": "Tela",
+  "author": "Vince Liuice",
+  "license": "GPL-3.0",
+  "page": "https://www.pling.com/p/1279924",
+  "preview": "tela.png",
+  "keys": [
+   "browser",
+   "files",
+   "terminal",
+   "settings",
+   "mail",
+   "music",
+   "games",
+   "chat",
+   "graphics",
+   "code",
+   "folder",
+   "documents",
+   "downloads",
+   "songs",
+   "pictures",
+   "text",
+   "image",
+   "audio",
+   "video",
+   "archive"
+  ],
+  "variants": [
+   {
+    "title": "",
+    "size": 3415,
+    "pling": 1279924,
+    "name": "01-Tela.tar.xz"
+   }
+  ]
+ },
+ {
+  "id": "whitesur",
+  "title": "WhiteSur",
+  "author": "Vince Liuice",
+  "license": "GPL-3.0",
+  "page": "https://www.pling.com/p/1405756",
+  "preview": "whitesur.png",
+  "keys": [
+   "browser",
+   "files",
+   "terminal",
+   "settings",
+   "mail",
+   "music",
+   "games",
+   "chat",
+   "graphics",
+   "code",
+   "folder",
+   "documents",
+   "downloads",
+   "songs",
+   "pictures",
+   "text",
+   "image",
+   "audio",
+   "video",
+   "archive"
+  ],
+  "variants": [
+   {
+    "title": "",
+    "size": 5428,
+    "pling": 1405756,
+    "name": "01-WhiteSur.tar.xz"
+   }
+  ]
+ },
+ {
+  "id": "tela-circle",
+  "title": "Tela circle",
+  "author": "Vince Liuice",
+  "license": "GPL-3.0",
+  "page": "https://www.pling.com/p/1359276",
+  "preview": "tela-circle.png",
+  "keys": [
+   "browser",
+   "files",
+   "terminal",
+   "settings",
+   "mail",
+   "music",
+   "games",
+   "chat",
+   "graphics",
+   "code",
+   "folder",
+   "documents",
+   "downloads",
+   "songs",
+   "pictures",
+   "text",
+   "image",
+   "audio",
+   "video",
+   "archive"
+  ],
+  "variants": [
+   {
+    "title": "",
+    "size": 3392,
+    "pling": 1359276,
+    "name": "01-Tela-circle.tar.xz"
+   }
+  ]
+ },
+ {
+  "id": "colloid",
+  "title": "Colloid",
+  "author": "Vince Liuice",
+  "license": "GPL-3.0",
+  "page": "https://www.pling.com/p/1661983",
+  "preview": "colloid.png",
+  "keys": [
+   "browser",
+   "files",
+   "terminal",
+   "settings",
+   "mail",
+   "music",
+   "games",
+   "chat",
+   "graphics",
+   "code",
+   "folder",
+   "documents",
+   "downloads",
+   "songs",
+   "pictures",
+   "text",
+   "image",
+   "audio",
+   "video",
+   "archive"
+  ],
+  "variants": [
+   {
+    "title": "",
+    "size": 4503,
+    "pling": 1661983,
+    "name": "01-Colloid.tar.xz"
+   }
+  ]
+ },
+ {
+  "id": "candy",
+  "title": "Candy",
+  "author": "Eliver Lara",
+  "license": "GPL-3.0",
+  "page": "https://www.pling.com/p/1305251",
+  "preview": "candy.png",
+  "keys": [
+   "browser",
+   "files",
+   "terminal",
+   "settings",
+   "mail",
+   "music",
+   "games",
+   "chat",
+   "graphics",
+   "code",
+   "folder",
+   "documents",
+   "downloads",
+   "songs",
+   "pictures",
+   "text",
+   "image",
+   "audio",
+   "video",
+   "archive"
+  ],
+  "variants": [
+   {
+    "title": "",
+    "size": 1701,
+    "pling": 1305251,
+    "name": "candy-icons.tar.xz"
+   }
+  ]
+ },
+ {
+  "id": "fluent",
+  "title": "Fluent",
+  "author": "Vince Liuice",
+  "license": "GPL-3.0",
+  "page": "https://www.pling.com/p/1477945",
+  "preview": "fluent.png",
+  "keys": [
+   "browser",
+   "files",
+   "terminal",
+   "settings",
+   "mail",
+   "music",
+   "games",
+   "chat",
+   "graphics",
+   "code",
+   "folder",
+   "documents",
+   "downloads",
+   "songs",
+   "pictures",
+   "text",
+   "image",
+   "audio",
+   "video",
+   "archive"
+  ],
+  "variants": [
+   {
+    "title": "",
+    "size": 4845,
+    "pling": 1477945,
+    "name": "01-Fluent.tar.xz"
+   }
+  ]
+ },
+ {
+  "id": "reversal",
+  "title": "Reversal",
+  "author": "Yeyushengfan258",
+  "license": "GPL-3.0",
+  "page": "https://www.pling.com/p/1340791",
+  "preview": "reversal.png",
+  "keys": [
+   "browser",
+   "files",
+   "terminal",
+   "settings",
+   "mail",
+   "music",
+   "games",
+   "chat",
+   "graphics",
+   "code",
+   "folder",
+   "documents",
+   "downloads",
+   "songs",
+   "pictures",
+   "text",
+   "image",
+   "audio",
+   "video",
+   "archive"
+  ],
+  "variants": [
+   {
+    "title": "",
+    "size": 6099,
+    "pling": 1340791,
+    "name": "Reversal.tar.xz"
+   }
+  ]
+ },
+ {
+  "id": "kora",
+  "title": "Kora",
+  "author": "bikass",
+  "license": "GPL-3.0",
+  "page": "https://www.pling.com/p/1256209",
+  "preview": "kora.png",
+  "keys": [
+   "browser",
+   "files",
+   "terminal",
+   "settings",
+   "mail",
+   "music",
+   "games",
+   "chat",
+   "graphics",
+   "code",
+   "folder",
+   "documents",
+   "downloads",
+   "songs",
+   "pictures",
+   "text",
+   "image",
+   "audio",
+   "video",
+   "archive"
+  ],
+  "variants": [
+   {
+    "title": "",
+    "size": 4441,
+    "pling": 1256209,
+    "name": "kora-2-0-5.tar.gz"
+   }
+  ]
+ },
+ {
+  "id": "beautyline",
+  "title": "BeautyLine",
+  "author": "Sajjad606",
+  "license": "GPL-3.0",
+  "page": "https://www.pling.com/p/1425426",
+  "preview": "beautyline.png",
+  "keys": [
+   "browser",
+   "files",
+   "terminal",
+   "settings",
+   "mail",
+   "music",
+   "games",
+   "chat",
+   "graphics",
+   "code",
+   "folder",
+   "documents",
+   "downloads",
+   "songs",
+   "pictures",
+   "text",
+   "image",
+   "audio",
+   "video",
+   "archive"
+  ],
+  "variants": [
+   {
+    "title": "",
+    "size": 4284,
+    "pling": 1425426,
+    "name": "BeautyLine.tar.gz"
+   }
+  ]
+ },
+ {
+  "id": "gruvbox-plus",
+  "title": "Gruvbox Plus",
+  "author": "SylEleuth",
+  "license": "GPL-3.0",
+  "page": "https://github.com/SylEleuth/gruvbox-plus-icon-pack",
+  "preview": "gruvbox-plus.png",
+  "keys": [
+   "browser",
+   "files",
+   "terminal",
+   "settings",
+   "mail",
+   "music",
+   "games",
+   "chat",
+   "graphics",
+   "code",
+   "folder",
+   "documents",
+   "downloads",
+   "songs",
+   "pictures",
+   "text",
+   "image",
+   "audio",
+   "video",
+   "archive"
+  ],
+  "variants": [
+   {
+    "title": "",
+    "size": 48393,
+    "url": "https://github.com/SylEleuth/gruvbox-plus-icon-pack/releases/download/v6.7.0/gruvbox-plus-icon-pack-6.7.0.zip",
+    "name": "gruvbox-plus-icon-pack-6.7.0.zip",
+    "sha256": "107ae9cadc473f81aaea88e06a24bcb8cacd41af3bb75d81d0d5e19f0babd7d9"
+   }
+  ]
+ },
+ {
+  "id": "nordzy",
+  "title": "Nordzy",
+  "author": "Molasses",
+  "license": "GPL-3.0",
+  "page": "https://github.com/MolassesLover/Nordzy-icon",
+  "preview": "nordzy.png",
+  "keys": [
+   "browser",
+   "files",
+   "terminal",
+   "settings",
+   "mail",
+   "music",
+   "games",
+   "chat",
+   "graphics",
+   "code",
+   "folder",
+   "documents",
+   "downloads",
+   "songs",
+   "pictures",
+   "text",
+   "image",
+   "audio",
+   "video",
+   "archive"
+  ],
+  "variants": [
+   {
+    "title": "",
+    "size": 5612,
+    "url": "https://github.com/MolassesLover/Nordzy-icon/releases/download/1.8.7/Nordzy.tar.gz",
+    "name": "Nordzy.tar.gz",
+    "sha256": "38c346bc4de165b79d5b678284b63cc0fa058dccea29ec1b6fabea7117d7b8ad"
+   }
+  ]
+ },
+ {
+  "id": "qogir",
+  "title": "Qogir",
+  "author": "Vince Liuice",
+  "license": "GPL-3.0",
+  "page": "https://www.pling.com/p/1296407",
+  "preview": "qogir.png",
+  "keys": [
+   "browser",
+   "files",
+   "terminal",
+   "settings",
+   "mail",
+   "music",
+   "games",
+   "chat",
+   "graphics",
+   "code",
+   "folder",
+   "documents",
+   "downloads",
+   "songs",
+   "pictures",
+   "text",
+   "image",
+   "audio",
+   "video",
+   "archive"
+  ],
+  "variants": [
+   {
+    "title": "",
+    "size": 5050,
+    "pling": 1296407,
+    "name": "01-Qogir.tar.xz"
+   }
+  ]
+ },
+ {
+  "id": "hatter",
+  "title": "Hatter",
+  "author": "Mibea",
+  "license": "GPL-3.0",
+  "page": "https://www.pling.com/p/2146096",
+  "preview": "hatter.png",
+  "keys": [
+   "browser",
+   "files",
+   "terminal",
+   "settings",
+   "mail",
+   "music",
+   "games",
+   "chat",
+   "graphics",
+   "code",
+   "folder",
+   "documents",
+   "downloads",
+   "songs",
+   "pictures",
+   "text",
+   "image",
+   "audio",
+   "video",
+   "archive"
+  ],
+  "variants": [
+   {
+    "title": "",
+    "size": 80012,
+    "pling": 2146096,
+    "name": "Hatter.zip",
+    "only": [
+     "Hatter"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "mcmojave-circle",
+  "title": "McMojave circle",
+  "author": "Vince Liuice",
+  "license": "GPL-3.0",
+  "page": "https://www.pling.com/p/1305429",
+  "preview": "mcmojave-circle.png",
+  "keys": [
+   "browser",
+   "files",
+   "terminal",
+   "settings",
+   "mail",
+   "music",
+   "games",
+   "chat",
+   "graphics",
+   "code",
+   "folder",
+   "documents",
+   "downloads",
+   "songs",
+   "pictures",
+   "text",
+   "image",
+   "audio",
+   "video",
+   "archive"
+  ],
+  "variants": [
+   {
+    "title": "",
+    "size": 5123,
+    "pling": 1305429,
+    "name": "01-McMojave-circle.tar.xz"
+   }
+  ]
+ },
+ {
+  "id": "vimix",
+  "title": "Vimix",
+  "author": "Vince Liuice",
+  "license": "CC-BY-SA-4.0",
+  "page": "https://www.pling.com/p/1273372",
+  "preview": "vimix.png",
+  "keys": [
+   "browser",
+   "files",
+   "terminal",
+   "settings",
+   "mail",
+   "music",
+   "games",
+   "chat",
+   "graphics",
+   "code",
+   "folder",
+   "documents",
+   "downloads",
+   "songs",
+   "pictures",
+   "text",
+   "image",
+   "audio",
+   "video",
+   "archive"
+  ],
+  "variants": [
+   {
+    "title": "",
+    "size": 2667,
+    "pling": 1273372,
+    "name": "Vimix.tar.xz"
+   }
+  ]
+ },
+ {
+  "id": "newaita",
+  "title": "Newaita",
+  "author": "Cybernix",
+  "license": "GPL-3.0",
+  "page": "https://www.pling.com/p/1625931",
+  "preview": "newaita.png",
+  "keys": [
+   "browser",
+   "files",
+   "terminal",
+   "settings",
+   "mail",
+   "music",
+   "games",
+   "chat",
+   "graphics",
+   "code",
+   "folder",
+   "documents",
+   "downloads",
+   "songs",
+   "pictures",
+   "text",
+   "image",
+   "audio",
+   "video",
+   "archive"
+  ],
+  "variants": [
+   {
+    "title": "",
+    "size": 32268,
+    "pling": 1625931,
+    "name": "Newaita-reborn.tar.gz"
+   }
+  ]
+ },
+ {
+  "id": "la-capitaine",
+  "title": "La Capitaine",
+  "author": "Keefer Rourke",
+  "license": "GPL-3.0",
+  "page": "https://github.com/keeferrourke/la-capitaine-icon-theme",
+  "preview": "la-capitaine.png",
+  "keys": [
+   "browser",
+   "files",
+   "terminal",
+   "settings",
+   "mail",
+   "music",
+   "games",
+   "chat",
+   "graphics",
+   "code",
+   "folder",
+   "documents",
+   "downloads",
+   "songs",
+   "pictures",
+   "text",
+   "image",
+   "audio",
+   "video",
+   "archive"
+  ],
+  "variants": [
+   {
+    "title": "",
+    "size": 10832,
+    "url": "https://codeload.github.com/keeferrourke/la-capitaine-icon-theme/tar.gz/8370e7c8f1fbbfdb66f08a325a6c1cd8b932afb3",
+    "name": "la-capitaine-icon-theme.tar.gz",
+    "tree256": "18f5c967ba8dfa9f3db242734b157bc6ba265602851a6cdbeb971303c016c270"
+   }
+  ]
+ },
+ {
+  "id": "flatery",
+  "title": "Flatery",
+  "author": "Cybernix",
+  "license": "CC-BY-NC-SA-3.0",
+  "page": "https://www.pling.com/p/1332404",
+  "preview": "flatery.png",
+  "keys": [
+   "browser",
+   "files",
+   "terminal",
+   "settings",
+   "mail",
+   "music",
+   "games",
+   "chat",
+   "graphics",
+   "code",
+   "folder",
+   "documents",
+   "downloads",
+   "songs",
+   "pictures",
+   "text",
+   "image",
+   "audio",
+   "video",
+   "archive"
+  ],
+  "variants": [
+   {
+    "title": "",
+    "size": 19278,
+    "pling": 1332404,
+    "name": "Flatery.tar.gz"
+   }
+  ]
+ },
+ {
+  "id": "morewaita",
+  "title": "MoreWaita",
+  "author": "Paulo",
+  "license": "GPL-3.0",
+  "page": "https://github.com/somepaulo/MoreWaita",
+  "preview": "morewaita.png",
+  "keys": [
+   "browser",
+   "files",
+   "settings",
+   "mail",
+   "music",
+   "games",
+   "chat",
+   "graphics",
+   "code",
+   "folder",
+   "documents",
+   "downloads",
+   "songs",
+   "pictures",
+   "text",
+   "image",
+   "audio",
+   "video",
+   "archive"
+  ],
+  "variants": [
+   {
+    "title": "",
+    "size": 10838,
+    "url": "https://codeload.github.com/somepaulo/MoreWaita/tar.gz/4cc08e84c77a3ebc5c20026282df93f67b5b44df",
+    "name": "MoreWaita.tar.gz",
+    "tree256": "446361e0f66c89beae47f1075487fb82ad19d1a5681ddfe2ec01ddb65e6cde71"
+   }
+  ]
+ },
+ {
+  "id": "monochrome",
+  "title": "Monochrome",
+  "author": "dirn",
+  "license": "GPL-3.0",
+  "page": "https://www.pling.com/p/2303161",
+  "preview": "monochrome.png",
+  "keys": [
+   "browser",
+   "files",
+   "terminal",
+   "settings",
+   "mail",
+   "music",
+   "games",
+   "chat",
+   "graphics",
+   "code",
+   "folder",
+   "documents",
+   "downloads",
+   "songs",
+   "pictures",
+   "text",
+   "image",
+   "audio",
+   "video",
+   "archive"
+  ],
+  "variants": [
+   {
+    "title": "",
+    "size": 3205,
+    "pling": 2303161,
+    "name": "yet-another-monochrome-icon-set.tar.gz"
+   }
+  ]
+ },
+ {
+  "id": "buuf",
+  "title": "Buuf",
+  "author": "Mattahan, nestort",
+  "license": "CC-BY-NC-SA-3.0",
+  "page": "https://www.pling.com/p/1012233",
+  "preview": "buuf.png",
+  "keys": [
+   "browser",
+   "files",
+   "terminal",
+   "settings",
+   "mail",
+   "music",
+   "games",
+   "chat",
+   "graphics",
+   "code",
+   "folder",
+   "documents",
+   "downloads",
+   "songs",
+   "pictures",
+   "text",
+   "image",
+   "audio",
+   "video",
+   "archive"
+  ],
+  "variants": [
+   {
+    "title": "",
+    "size": 66453,
+    "pling": 1012233,
+    "name": "master.tar.gz"
+   }
+  ]
+ },
+ {
+  "id": "chicago95",
+  "title": "Chicago95",
+  "author": "Grassmunk",
+  "license": "GPL-3.0",
+  "page": "https://github.com/grassmunk/Chicago95",
+  "preview": "chicago95.png",
+  "keys": [
+   "browser",
+   "files",
+   "terminal",
+   "settings",
+   "mail",
+   "music",
+   "games",
+   "graphics",
+   "code",
+   "folder",
+   "documents",
+   "downloads",
+   "songs",
+   "pictures",
+   "text",
+   "image",
+   "audio",
+   "video",
+   "archive"
+  ],
+  "variants": [
+   {
+    "title": "",
+    "size": 27811,
+    "url": "https://codeload.github.com/grassmunk/Chicago95/tar.gz/5da19b8b1e2a886ebf6628403023d5fac3acc3ee",
+    "name": "Chicago95.tar.gz",
+    "tree256": "89fdb49bb657927853871aeb5e5b41f918cbec03aab82be1e6ade90aec10ce31",
+    "only": [
+     "Chicago95"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "beautydream",
+  "title": "BeautyDream",
+  "author": "Sajjad606",
+  "license": "GPL-3.0",
+  "page": "https://www.pling.com/p/2128085",
+  "preview": "beautydream.png",
+  "keys": [
+   "browser",
+   "files",
+   "terminal",
+   "settings",
+   "mail",
+   "music",
+   "games",
+   "chat",
+   "graphics",
+   "code",
+   "folder",
+   "documents",
+   "downloads",
+   "songs",
+   "pictures",
+   "text",
+   "image",
+   "audio",
+   "video",
+   "archive"
+  ],
+  "variants": [
+   {
+    "title": "",
+    "size": 4120,
+    "pling": 2128085,
+    "name": "BeautyDream.tar.gz"
+   }
+  ]
+ },
+ {
+  "id": "win11",
+  "title": "Win11",
+  "author": "Yeyushengfan258",
+  "license": "GPL-3.0",
+  "page": "https://www.pling.com/p/1546069",
+  "preview": "win11.png",
+  "keys": [
+   "browser",
+   "files",
+   "terminal",
+   "settings",
+   "mail",
+   "music",
+   "games",
+   "chat",
+   "graphics",
+   "code",
+   "folder",
+   "documents",
+   "downloads",
+   "songs",
+   "pictures",
+   "text",
+   "image",
+   "audio",
+   "video",
+   "archive"
+  ],
+  "variants": [
+   {
+    "title": "",
+    "size": 6731,
+    "pling": 1546069,
+    "name": "Win11.tar.xz"
+   }
+  ]
+ },
+ {
+  "id": "infinity-glass",
+  "title": "Infinity Glass",
+  "author": "naruto-uzumaki",
+  "license": "GPL-3.0",
+  "page": "https://www.pling.com/p/2112373",
+  "preview": "infinity-glass.png",
+  "keys": [
+   "browser",
+   "files",
+   "terminal",
+   "settings",
+   "mail",
+   "music",
+   "games",
+   "chat",
+   "graphics",
+   "code",
+   "folder",
+   "documents",
+   "downloads",
+   "songs",
+   "pictures",
+   "text",
+   "image",
+   "audio",
+   "video",
+   "archive"
+  ],
+  "variants": [
+   {
+    "title": "",
+    "size": 7523,
+    "pling": 2112373,
+    "name": "Infinity-Glass-Icon-Theme-0.4.7.tar.gz"
+   }
+  ]
+ },
+ {
+  "id": "beautysolar",
+  "title": "BeautySolar",
+  "author": "Sajjad606",
+  "license": "GPL-3.0",
+  "page": "https://www.pling.com/p/2037657",
+  "preview": "beautysolar.png",
+  "keys": [
+   "browser",
+   "files",
+   "terminal",
+   "settings",
+   "mail",
+   "music",
+   "games",
+   "chat",
+   "graphics",
+   "code",
+   "folder",
+   "documents",
+   "downloads",
+   "songs",
+   "pictures",
+   "text",
+   "image",
+   "audio",
+   "video",
+   "archive"
+  ],
+  "variants": [
+   {
+    "title": "",
+    "size": 2673,
+    "pling": 2037657,
+    "name": "BeautySolar.tar.gz"
+   }
+  ]
+ },
+ {
+  "id": "haiku",
+  "title": "Haiku",
+  "author": "Haiku, Inc.",
+  "license": "MIT",
+  "page": "https://www.pling.com/p/2087825",
+  "preview": "haiku.png",
+  "keys": [
+   "browser",
+   "files",
+   "terminal",
+   "settings",
+   "mail",
+   "games",
+   "chat",
+   "graphics",
+   "code",
+   "folder",
+   "documents",
+   "downloads",
+   "songs",
+   "pictures",
+   "text",
+   "image",
+   "audio",
+   "video",
+   "archive"
+  ],
+  "variants": [
+   {
+    "title": "",
+    "size": 27060,
+    "pling": 2087825,
+    "name": "Haiku-1.2.tar.gz"
+   }
+  ]
+ },
+ {
+  "id": "lyra",
+  "title": "Lyra",
+  "author": "Yeyushengfan258",
+  "license": "GPL-3.0",
+  "page": "https://www.pling.com/p/1460991",
+  "preview": "lyra.png",
+  "keys": [
+   "browser",
+   "files",
+   "terminal",
+   "settings",
+   "mail",
+   "music",
+   "games",
+   "chat",
+   "graphics",
+   "code",
+   "folder",
+   "documents",
+   "downloads",
+   "songs",
+   "pictures",
+   "text",
+   "image",
+   "audio",
+   "video",
+   "archive"
+  ],
+  "variants": [
+   {
+    "title": "",
+    "size": 3762,
+    "pling": 1460991,
+    "name": "lyra.tar.xz"
+   }
+  ]
+ },
+ {
+  "id": "zafiro",
+  "title": "Zafiro",
+  "author": "zayronXIO",
+  "license": "AGPL-3.0",
+  "page": "https://www.pling.com/p/1209330",
+  "preview": "zafiro.png",
+  "keys": [
+   "browser",
+   "files",
+   "terminal",
+   "settings",
+   "mail",
+   "music",
+   "games",
+   "chat",
+   "graphics",
+   "code",
+   "folder",
+   "documents",
+   "downloads",
+   "songs",
+   "pictures",
+   "text",
+   "image",
+   "audio",
+   "video",
+   "archive"
+  ],
+  "variants": [
+   {
+    "title": "",
+    "size": 3039,
+    "pling": 1209330,
+    "name": "Zafiro-Icons-Dark.tar.xz"
+   }
+  ]
+ },
+ {
+  "id": "sours",
+  "title": "Sours",
+  "author": "tully-t",
+  "license": "GPL-3.0",
+  "page": "https://www.pling.com/p/2214536",
+  "preview": "sours.png",
+  "keys": [
+   "browser",
+   "files",
+   "terminal",
+   "settings",
+   "mail",
+   "music",
+   "games",
+   "chat",
+   "graphics",
+   "code",
+   "folder",
+   "documents",
+   "downloads",
+   "songs",
+   "pictures",
+   "text",
+   "image",
+   "audio",
+   "video",
+   "archive"
+  ],
+  "variants": [
+   {
+    "title": "",
+    "size": 4060,
+    "pling": 2214536,
+    "name": "Sours.tar.gz"
+   }
+  ]
+ },
+ {
+  "id": "we10x",
+  "title": "We10X",
+  "author": "Yeyushengfan258",
+  "license": "GPL-3.0",
+  "page": "https://www.pling.com/p/1366371",
+  "preview": "we10x.png",
+  "keys": [
+   "browser",
+   "files",
+   "terminal",
+   "settings",
+   "mail",
+   "music",
+   "games",
+   "chat",
+   "graphics",
+   "code",
+   "folder",
+   "documents",
+   "downloads",
+   "songs",
+   "pictures",
+   "text",
+   "image",
+   "audio",
+   "video",
+   "archive"
+  ],
+  "variants": [
+   {
+    "title": "",
+    "size": 7046,
+    "pling": 1366371,
+    "name": "We10X.tar.xz"
+   }
+  ]
+ },
+ {
+  "id": "cupertino",
+  "title": "Cupertino",
+  "author": "umayanga",
+  "license": "LGPL-3.0",
+  "page": "https://www.pling.com/p/1102582",
+  "preview": "cupertino.png",
+  "keys": [
+   "browser",
+   "files",
+   "terminal",
+   "settings",
+   "mail",
+   "music",
+   "games",
+   "chat",
+   "graphics",
+   "code",
+   "folder",
+   "documents",
+   "downloads",
+   "songs",
+   "pictures",
+   "text",
+   "image",
+   "audio",
+   "video",
+   "archive"
+  ],
+  "variants": [
+   {
+    "title": "",
+    "size": 27653,
+    "pling": 1102582,
+    "name": "Cupertino.tar.xz"
+   }
+  ]
+ },
+ {
+  "id": "technotronic",
+  "title": "Technotronic",
+  "author": "dreifacherspass",
+  "license": "CC-BY-SA-4.0",
+  "page": "https://www.pling.com/p/1999292",
+  "preview": "technotronic.png",
+  "keys": [
+   "browser",
+   "files",
+   "terminal",
+   "settings",
+   "mail",
+   "music",
+   "games",
+   "chat",
+   "graphics",
+   "code",
+   "folder",
+   "documents",
+   "downloads",
+   "songs",
+   "pictures",
+   "text",
+   "image",
+   "audio",
+   "video",
+   "archive"
+  ],
+  "variants": [
+   {
+    "title": "",
+    "size": 3942,
+    "pling": 1999292,
+    "name": "cyberpunk-technotronic-icon-theme.v175.tar.xz"
+   }
+  ]
+ },
+ {
+  "id": "pure",
+  "title": "Pure",
+  "author": "mjkim0727",
+  "license": "GPL-3.0",
+  "page": "https://www.pling.com/p/2297060",
+  "preview": "pure.png",
+  "keys": [
+   "browser",
+   "files",
+   "terminal",
+   "settings",
+   "mail",
+   "music",
+   "games",
+   "chat",
+   "graphics",
+   "code",
+   "folder",
+   "documents",
+   "downloads",
+   "songs",
+   "pictures",
+   "text",
+   "image",
+   "audio",
+   "video",
+   "archive"
+  ],
+  "variants": [
+   {
+    "title": "",
+    "size": 10075,
+    "pling": 2297060,
+    "name": "Pure.tar.gz"
+   }
+  ]
+ },
+ {
+  "id": "uos",
+  "title": "Uos",
+  "author": "zayronXIO",
+  "license": "CC-BY-SA-4.0",
+  "page": "https://www.pling.com/p/1349376",
+  "preview": "uos.png",
+  "keys": [
+   "browser",
+   "files",
+   "terminal",
+   "settings",
+   "mail",
+   "music",
+   "games",
+   "chat",
+   "graphics",
+   "code",
+   "folder",
+   "documents",
+   "downloads",
+   "songs",
+   "pictures",
+   "text",
+   "image",
+   "audio",
+   "video",
+   "archive"
+  ],
+  "variants": [
+   {
+    "title": "",
+    "size": 6686,
+    "pling": 1349376,
+    "name": "Uos-fulldistro-icons.tar.xz"
+   }
+  ]
+ },
+ {
+  "id": "inverse",
+  "title": "Inverse",
+  "author": "Yeyushengfan258",
+  "license": "GPL-3.0",
+  "page": "https://www.pling.com/p/1344791",
+  "preview": "inverse.png",
+  "keys": [
+   "browser",
+   "files",
+   "terminal",
+   "settings",
+   "mail",
+   "music",
+   "games",
+   "chat",
+   "graphics",
+   "code",
+   "folder",
+   "documents",
+   "downloads",
+   "songs",
+   "pictures",
+   "text",
+   "image",
+   "audio",
+   "video",
+   "archive"
+  ],
+  "variants": [
+   {
+    "title": "",
+    "size": 3733,
+    "pling": 1344791,
+    "name": "Inverse.tar.xz"
+   }
+  ]
+ },
+ {
+  "id": "bloom",
+  "title": "Bloom",
+  "author": "hendra",
+  "license": "GPL-3.0",
+  "page": "https://www.pling.com/p/1481977",
+  "preview": "bloom.png",
+  "keys": [
+   "browser",
+   "files",
+   "terminal",
+   "settings",
+   "mail",
+   "music",
+   "games",
+   "chat",
+   "graphics",
+   "code",
+   "folder",
+   "documents",
+   "downloads",
+   "songs",
+   "pictures",
+   "text",
+   "image",
+   "audio",
+   "video",
+   "archive"
+  ],
+  "variants": [
+   {
+    "title": "",
+    "size": 13608,
+    "pling": 1481977,
+    "name": "Bloom.tar.gz"
+   }
+  ]
+ },
+ {
+  "id": "win10sur",
+  "title": "Win10Sur",
+  "author": "Yeyushengfan258",
+  "license": "GPL-3.0",
+  "page": "https://www.pling.com/p/1440037",
+  "preview": "win10sur.png",
+  "keys": [
+   "browser",
+   "files",
+   "terminal",
+   "settings",
+   "mail",
+   "music",
+   "games",
+   "chat",
+   "graphics",
+   "code",
+   "folder",
+   "documents",
+   "downloads",
+   "songs",
+   "pictures",
+   "text",
+   "image",
+   "audio",
+   "video",
+   "archive"
+  ],
+  "variants": [
+   {
+    "title": "",
+    "size": 3714,
+    "pling": 1440037,
+    "name": "Win10Sur.tar.xz"
+   }
+  ]
+ },
+ {
+  "id": "oranchelo",
+  "title": "Oranchelo",
+  "author": "zayronXIO",
+  "license": "GPL-3.0",
+  "page": "https://www.pling.com/p/1015801",
+  "preview": "oranchelo.png",
+  "keys": [
+   "browser",
+   "files",
+   "terminal",
+   "settings",
+   "mail",
+   "music",
+   "games",
+   "chat",
+   "graphics",
+   "code",
+   "folder",
+   "documents",
+   "downloads",
+   "songs",
+   "pictures",
+   "text",
+   "image",
+   "audio",
+   "video",
+   "archive"
+  ],
+  "variants": [
+   {
+    "title": "",
+    "size": 6444,
+    "pling": 1015801,
+    "name": "Oranchelo.tar.xz"
+   }
+  ]
+ },
+ {
+  "id": "miya",
+  "title": "Miya",
+  "author": "Yeyushengfan258",
+  "license": "GPL-3.0",
+  "page": "https://www.pling.com/p/1715694",
+  "preview": "miya.png",
+  "keys": [
+   "browser",
+   "files",
+   "terminal",
+   "settings",
+   "mail",
+   "music",
+   "games",
+   "chat",
+   "graphics",
+   "code",
+   "folder",
+   "documents",
+   "downloads",
+   "songs",
+   "pictures",
+   "text",
+   "image",
+   "audio",
+   "video",
+   "archive"
+  ],
+  "variants": [
+   {
+    "title": "",
+    "size": 2493,
+    "pling": 1715694,
+    "name": "Miya.tar.xz"
+   }
+  ]
+ },
+ {
+  "id": "catalina",
+  "title": "Catalina",
+  "author": "zayronXIO",
+  "license": "AGPL-3.0",
+  "page": "https://www.pling.com/p/1309810",
+  "preview": "catalina.png",
+  "keys": [
+   "browser",
+   "files",
+   "terminal",
+   "settings",
+   "mail",
+   "music",
+   "games",
+   "chat",
+   "graphics",
+   "code",
+   "folder",
+   "documents",
+   "downloads",
+   "songs",
+   "pictures",
+   "text",
+   "image",
+   "audio",
+   "video",
+   "archive"
+  ],
+  "variants": [
+   {
+    "title": "",
+    "size": 9105,
+    "pling": 1309810,
+    "name": "Os-Catalina-icons.tar.xz"
+   }
+  ]
+ },
+ {
+  "id": "obsidian",
+  "title": "Obsidian",
+  "author": "madmaxms",
+  "license": "GPL-3.0",
+  "page": "https://github.com/madmaxms/iconpack-obsidian",
+  "preview": "obsidian.png",
+  "keys": [
+   "browser",
+   "files",
+   "terminal",
+   "settings",
+   "mail",
+   "music",
+   "games",
+   "chat",
+   "graphics",
+   "code",
+   "folder",
+   "documents",
+   "downloads",
+   "songs",
+   "pictures",
+   "text",
+   "image",
+   "audio",
+   "video",
+   "archive"
+  ],
+  "variants": [
+   {
+    "title": "",
+    "size": 69539,
+    "url": "https://codeload.github.com/madmaxms/iconpack-obsidian/tar.gz/4cccdd3f2a1ac20bc0beea31ffb7a2ccdc424842",
+    "name": "iconpack-obsidian.tar.gz",
+    "tree256": "423b7a45bfd9d7b75dbf31b92c34cfd99535f1b09252fa55bc823e96652ed51e",
+    "only": [
+     "Obsidian"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "antu",
+  "title": "Antu",
+  "author": "Fabian Alexis",
+  "license": "CC-BY-SA-3.0",
+  "page": "https://www.pling.com/p/1188266",
+  "preview": "antu.png",
+  "keys": [
+   "browser",
+   "files",
+   "terminal",
+   "settings",
+   "mail",
+   "music",
+   "games",
+   "chat",
+   "graphics",
+   "code",
+   "folder",
+   "documents",
+   "downloads",
+   "songs",
+   "pictures",
+   "text",
+   "image",
+   "audio",
+   "video",
+   "archive"
+  ],
+  "variants": [
+   {
+    "title": "",
+    "size": 12423,
+    "pling": 1188266,
+    "name": "Antu-icons.tar.gz"
+   }
+  ]
+ },
+ {
+  "id": "rowaita",
+  "title": "Rowaita",
+  "author": "grasey",
+  "license": "GPL-3.0",
+  "page": "https://www.pling.com/p/1877058",
+  "preview": "rowaita.png",
+  "keys": [
+   "browser",
+   "files",
+   "terminal",
+   "settings",
+   "mail",
+   "music",
+   "games",
+   "chat",
+   "graphics",
+   "code",
+   "folder",
+   "documents",
+   "downloads",
+   "songs",
+   "pictures",
+   "text",
+   "image",
+   "audio",
+   "video",
+   "archive"
+  ],
+  "variants": [
+   {
+    "title": "",
+    "size": 7005,
+    "pling": 1877058,
+    "name": "Rowaita-icons-theme.tar.xz",
+    "only": [
+     "Rowaita",
+     "Rowaita-Default-Dark",
+     "Rowaita-Default-Light"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "manasarovar",
+  "title": "Manasarovar",
+  "author": "tarma",
+  "license": "GPL-3.0",
+  "page": "https://www.pling.com/p/1469971",
+  "preview": "manasarovar.png",
+  "keys": [
+   "browser",
+   "files",
+   "terminal",
+   "settings",
+   "mail",
+   "music",
+   "games",
+   "chat",
+   "graphics",
+   "code",
+   "folder",
+   "documents",
+   "downloads",
+   "songs",
+   "pictures",
+   "text",
+   "image",
+   "audio",
+   "video",
+   "archive"
+  ],
+  "variants": [
+   {
+    "title": "",
+    "size": 4420,
+    "pling": 1469971,
+    "name": "manasarovar-2-2-7.tar.gz"
+   }
+  ]
+ },
+ {
+  "id": "fairywren",
+  "title": "FairyWren",
+  "author": "freshdoctor",
+  "license": "GPL-3.0",
+  "page": "https://www.pling.com/p/2330107",
+  "preview": "fairywren.png",
+  "keys": [
+   "browser",
+   "files",
+   "terminal",
+   "settings",
+   "mail",
+   "music",
+   "games",
+   "chat",
+   "graphics",
+   "code",
+   "folder",
+   "documents",
+   "downloads",
+   "songs",
+   "pictures",
+   "text",
+   "image",
+   "audio",
+   "video",
+   "archive"
+  ],
+  "variants": [
+   {
+    "title": "",
+    "size": 7105,
+    "pling": 2330107,
+    "name": "FairyWren-2617.tar.xz"
+   }
+  ]
+ },
+ {
+  "id": "surupp",
+  "title": "Suru++",
+  "author": "Gusbemacbe",
+  "license": "GPL-3.0",
+  "page": "https://github.com/suru-plus/suru-plus",
+  "preview": "surupp.png",
+  "keys": [
+   "browser",
+   "files",
+   "terminal",
+   "settings",
+   "mail",
+   "music",
+   "games",
+   "chat",
+   "graphics",
+   "code",
+   "folder",
+   "documents",
+   "downloads",
+   "songs",
+   "pictures",
+   "text",
+   "image",
+   "audio",
+   "video",
+   "archive"
+  ],
+  "variants": [
+   {
+    "title": "",
+    "size": 13875,
+    "url": "https://codeload.github.com/suru-plus/suru-plus/tar.gz/09336add7ee79f826e25e0b9dda86313f10ba981",
+    "name": "suru-plus.tar.gz",
+    "tree256": "c72eae8d960467c085ed628d9da2f789433362308ed83ed87093b63704388823",
+    "only": [
+     "Suru++",
+     "Suru++-Light"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "mcmuse-circle",
+  "title": "McMuse circle",
+  "author": "Yeyushengfan258",
+  "license": "GPL-3.0",
+  "page": "https://www.pling.com/p/1362227",
+  "preview": "mcmuse-circle.png",
+  "keys": [
+   "browser",
+   "files",
+   "terminal",
+   "settings",
+   "mail",
+   "music",
+   "games",
+   "chat",
+   "graphics",
+   "code",
+   "folder",
+   "documents",
+   "downloads",
+   "songs",
+   "pictures",
+   "text",
+   "image",
+   "audio",
+   "video",
+   "archive"
+  ],
+  "variants": [
+   {
+    "title": "",
+    "size": 2493,
+    "pling": 1362227,
+    "name": "McMuse-circle.tar.xz"
+   }
+  ]
+ },
+ {
+  "id": "oxylite",
+  "title": "Oxylite",
+  "author": "mx-2",
+  "license": "GPL-3.0",
+  "page": "https://www.pling.com/p/2055724",
+  "preview": "oxylite.png",
+  "keys": [
+   "browser",
+   "files",
+   "terminal",
+   "settings",
+   "mail",
+   "games",
+   "graphics",
+   "code",
+   "folder",
+   "documents",
+   "downloads",
+   "songs",
+   "pictures",
+   "text",
+   "image",
+   "audio",
+   "video",
+   "archive"
+  ],
+  "variants": [
+   {
+    "title": "",
+    "size": 8315,
+    "pling": 2055724,
+    "name": "oxylite-icon-theme-v1.3.0.tar.gz"
+   }
+  ]
+ }
+]
