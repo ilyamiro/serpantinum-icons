@@ -13,7 +13,7 @@ PluginCard {
     readonly property bool used: (modelData.variants.length === 0 ? main.inUse(modelData, 0) : modelData.variants.some((one, at) => main.inUse(modelData, at)))
     readonly property bool fromStore: modelData.kind === "store"
     readonly property string about: {
-        if (fromStore) return plugin.t("downloads", "{count} downloads").replace("{count}", modelData.downloads.toLocaleString(Qt.locale(), "f", 0));
+        if (fromStore) return plugin.t("downloads", "{count} downloads").replace("{count}", modelData.downloads.toLocaleString(Qt.locale(plugin.shell.locale), "f", 0));
         return modelData.author;
     }
 

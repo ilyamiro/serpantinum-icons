@@ -22,7 +22,8 @@
   "i18n": "i18n",
   "permissions": [
     "exec",
-    "network"
+    "network",
+    "theme-control"
   ],
   "programs": [
     "python3",

@@ -46,6 +46,7 @@ PluginMain {
     property var designs: []
     property var picks: []
     property string current: ""
+    property var settled: null
 
     property string tab: "designs"
     property string query: ""
@@ -170,21 +171,21 @@ PluginMain {
             problem = errorText({ "error": "blocked" });
             return;
         }
-        const before = chosen;
         plugin.setSetting("chosen", wanted);
-        put(() => plugin.setSetting("chosen", before));
+        put();
     }
 
-    function put(undo) {
+    function put() {
         if (!chosen || !allowed) return;
         add("apply", false, finish => {
+            const wanted = chosen;
             const done = answer => {
-                if (answer && answer.error && undo) undo();
+                if (!answer || !answer.error) settled = wanted;
+                else if (!differ(chosen, wanted)) plugin.setSetting("chosen", settled);
                 finish(answer);
             };
-            const wanted = chosen;
             if (!wanted) {
-                done(null);
+                finish(null);
                 return;
             }
             if (wanted.design) {
@@ -207,12 +208,18 @@ PluginMain {
                 return;
             }
             current = base;
-            const notes = [answer.shell ? plugin.t("shell_later", "The launcher and dock of the shell change after \"serpantinum restart\" or the next login")
+            const notes = dress(name) ? [] : [answer.shell ? plugin.t("shell_later", "The launcher and dock of the shell change after \"serpantinum restart\" or the next login")
                 : plugin.t("shell_never", "The shell's own icons only change if QT_QPA_PLATFORMTHEME is set to qt6ct")];
             if (answer.skipped.length > 0) notes.push(plugin.t("skipped", "Some apps may keep the old icons, because {file} can't be changed").replace("{file}", answer.skipped[0].replace(Quickshell.env("HOME"), "~")));
             hint = notes.join("\n");
             engine(["tidy", name], () => done(null));
         });
+    }
+
+    function dress(name) {
+        if (!plugin.themeControl || !plugin.themeControl.setIcons) return false;
+        plugin.themeControl.setIcons(name);
+        return true;
     }
 
     function choose(one, at) {
@@ -302,15 +309,16 @@ PluginMain {
     }
 
     function reset() {
-        const before = chosen;
         plugin.setSetting("chosen", null);
         add("apply", false, done => engine(["reset", state], answer => {
             if (answer.error) {
-                plugin.setSetting("chosen", before);
+                if (!chosen) plugin.setSetting("chosen", settled);
                 done(answer);
                 return;
             }
+            settled = null;
             hint = "";
+            if (answer.shell !== undefined) dress(answer.shell);
             if (answer.theme) current = answer.theme;
             refresh(() => {
                 selectCurrent();
@@ -525,7 +533,10 @@ PluginMain {
             if (answer.error || current !== "") return;
             if (chosen && !answer.ours) plugin.setSetting("chosen", null);
             current = answer.base;
-            if (chosen && (chosen.design || folderColor !== "")) put();
+            settled = chosen;
+            if (!chosen) return;
+            dress(answer.theme);
+            if (chosen.design || folderColor !== "") put();
         });
         refresh();
         refreshDesigns();

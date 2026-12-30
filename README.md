@@ -21,14 +21,16 @@ Add **Icons** to the bar and click it, or open it from the launcher or the menu 
 
 ## When icons change
 
-GTK apps change right away, other apps at the latest when you open them again. The launcher and dock of the shell itself change after `serpantinum restart` or the next login, and only if `QT_QPA_PLATFORMTHEME` is set to `qt6ct`, as the shell's own Hyprland and niri configs do.
+The shell and GTK apps change right away, other apps at the latest when you open them again.
+
+Serpantinum 2.8.3 can't change its own icons while it runs. There, the launcher and dock follow after `serpantinum restart` or the next login, and only if `QT_QPA_PLATFORMTHEME` is set to `qt6ct`, as the shell's own Hyprland and niri configs do.
 
 The designs cover about 850 apps. Emoji and SerenityOS cover the common ones. Everything a design lacks comes from the theme you had before.
 
 ## What it changes
 
 - Themes go to `~/.local/share/icons`. It only deletes the ones it put there
-- The icon theme in gsettings, in the GTK 3 and 4 `settings.ini`, in `qt5ct.conf` and `qt6ct.conf`, and in `kdeglobals`. Files that do not exist are left alone, except for the one of `qt6ct` or `qt5ct` if that is what your Qt apps use
+- The icon theme in gsettings, in the GTK 3 and 4 `settings.ini`, in `qt5ct.conf` and `qt6ct.conf`, and in `kdeglobals`. Files that do not exist are left alone, except for the one of `qt6ct` or `qt5ct` if that is what your Qt apps use, and `settings.ini` if gsettings does not work
 
 **Restore old icons** puts all of that back. Press it before you remove the plugin, because the icons stay otherwise.
 
@@ -47,7 +49,7 @@ serpantinum plugin ipc serpantinum.icons status
 
 Nothing is loaded until you ask for it. The store tab talks to pling.com, which sees what you search for. Recommended themes come from pling.com or GitHub. Those from GitHub are checked against a known checksum, those from pling.com against the one it gives. A download is only read for pictures, and nothing in it is ever run.
 
-It asks for the permission to run programs, for `python3`, and for internet access, for the store and the downloads.
+It asks for the permission to run programs, for `python3`, for internet access, for the store and the downloads, and for theme control, to change the icons of the shell.
 
 ## Credits
 

@@ -18,7 +18,7 @@ PluginCard {
     readonly property string about: {
         if (!one) return "";
         const parts = [one.author, one.license];
-        if (one.kind === "store") parts.push(plugin.t("downloads", "{count} downloads").replace("{count}", one.downloads.toLocaleString(Qt.locale(), "f", 0)));
+        if (one.kind === "store") parts.push(plugin.t("downloads", "{count} downloads").replace("{count}", one.downloads.toLocaleString(Qt.locale(plugin.shell.locale), "f", 0)));
         if (offer && !ready && offer.size > 0) parts.push(Math.max(1, Math.round(offer.size / 1024)) + " MB");
         return parts.filter(part => part !== "").join(" · ");
     }

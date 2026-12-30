@@ -720,12 +720,9 @@ def command_tidy(keep):
 
 
 def behind(state):
-    try:
-        before = json.loads(Path(state).read_text())
-        names = [before.get("gsettings"), *before.get("files", {}).values()]
-        return next((name for name in names if name and find_theme(name)), "Adwaita")
-    except (OSError, ValueError, AttributeError):
-        return command_current()["theme"] or "Adwaita"
+    before, now = saved(state), command_current(state)
+    names = [before.get("gsettings"), *before.get("files", {}).values()] if now["ours"] else [now["theme"]]
+    return next((name for name in names if name and find_theme(name)), "Adwaita")
 
 
 def parts_of(name):
@@ -800,11 +797,20 @@ def unpack_all(path, into):
             tool = shutil.which("bsdtar") or shutil.which("7z") or shutil.which("7zz")
             if tool is None or path.suffix.lower() not in (".7z", ".rar"):
                 raise Problem("unknown_file")
+            if unpacked_size(tool, path) > MAX_UNPACKED:
+                raise Problem("too_big")
             arguments = [tool, "-xf", str(path), "-C", str(into)] if tool.endswith("bsdtar") else [tool, "x", "-y", f"-o{into}", str(path)]
             if subprocess.run(arguments, stdin=subprocess.DEVNULL, capture_output=True, timeout=300).returncode != 0:
                 raise Problem("unknown_file")
     make_links(into, links)
     drop_strays(into)
+
+
+def unpacked_size(tool, path):
+    tar = tool.endswith("bsdtar")
+    told = subprocess.run([tool, "-tvf", str(path)] if tar else [tool, "l", "-slt", str(path)], stdin=subprocess.DEVNULL, capture_output=True, timeout=120)
+    sizes = re.findall(rb"(?m)^\S+ +\d+ +\S+ +\S+ +(\d+) " if tar else rb"(?m)^Size = (\d+)", told.stdout)
+    return sum(map(int, sizes))
 
 
 class Settled:
@@ -1040,7 +1046,7 @@ def command_remove(*names):
         raise Problem("gone")
     for name in going:
         going += [other for other, mark in ours.items() if name in mark.get("needs", []) and other not in going]
-    used = set(chain(command_current()["theme"]))
+    used = {name for theme in themes_now() for name in chain(theme)}
     used |= {need for name in used for need in ours.get(name, {}).get("needs", [])}
     if used & set(going):
         raise Problem("in_use")
@@ -1106,14 +1112,18 @@ def ini_set(path, section, key, value):
         write(path, new)
 
 
-def remember(state, theme):
+def saved(state):
     try:
-        before = json.loads(state.read_text())
-        if command_current()["theme"] == before["applied"]:
-            write(state, json.dumps({**before, "applied": theme}, indent=1))
-            return
-    except (OSError, ValueError, KeyError, TypeError):
-        pass
+        before = json.loads(Path(state).read_text())
+        return before if isinstance(before, dict) else {}
+    except (OSError, ValueError):
+        return {}
+
+
+def remember(state, theme):
+    if command_current(state)["ours"]:
+        write(state, json.dumps({**saved(state), "applied": theme}, indent=1))
+        return
     files = {str(path): ini_get(path, section, key) if path.exists() else "" for path, section, key, _ in places_to_set()}
     write(state, json.dumps({"applied": theme, "gsettings": gsettings(), "files": files, "missing": [path for path in files if not Path(path).exists()]}, indent=1))
 
@@ -1129,10 +1139,11 @@ def command_apply(theme, state):
     remember(state, theme)
     done = run("gsettings", "set", "org.gnome.desktop.interface", "icon-theme", theme)
     reached = done is not None and done.returncode == 0 and gsettings() == theme
+    write(state, json.dumps({**saved(state), "reached": reached}, indent=1))
     skipped = []
     for path, section, key, needed in places_to_set():
         try:
-            if path.exists() or needed:
+            if path.exists() or needed or section == "Settings" and not reached:
                 ini_set(path, section, key, theme)
         except (OSError, UnicodeDecodeError):
             if section != "Settings" or not reached:
@@ -1167,20 +1178,26 @@ def command_reset(state):
     for theme in ICONS.iterdir() if ICONS.is_dir() else []:
         if (mark_of(theme) or {}).get("made"):
             shutil.rmtree(theme, ignore_errors=True)
-    return {"skipped": skipped, **command_current()}
+    return {"skipped": skipped, "theme": next(iter(themes_now()), ""), "shell": shell_theme()}
 
 
-def command_current(state=""):
-    names = [gsettings(), *(ini_get(path, section, key) for path, section, key, _ in places_to_set() if path.exists())]
-    theme = next((name for name in names if name), "")
-    if not state:
-        return {"theme": theme}
+def shell_theme():
+    platform = os.environ.get("QT_QPA_PLATFORMTHEME", "")
+    if platform == "gtk3":
+        return gsettings() or ""
+    return next((ini_get(path, section, key) or "" for path, section, key, needed in places_to_set() if needed), "")
+
+
+def themes_now(reached=True):
+    names = [gsettings() if reached else "", *(ini_get(path, section, key) for path, section, key, _ in places_to_set())]
+    return [name for name in names if name]
+
+
+def command_current(state):
+    before = saved(state)
+    theme = next(iter(themes_now(before.get("reached", True))), "")
     mark = mark_of(ICONS / theme) or {} if theme else {}
-    try:
-        ours = json.loads(Path(state).read_text())["applied"] == theme
-    except (OSError, ValueError, KeyError, TypeError):
-        ours = False
-    return {"theme": theme, "base": mark.get("theme", theme), "ours": ours}
+    return {"theme": theme, "base": mark.get("theme", theme), "ours": theme != "" and before.get("applied") == theme}
 
 
 COMMANDS = {
