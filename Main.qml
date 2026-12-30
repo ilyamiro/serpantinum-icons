@@ -166,13 +166,22 @@ PluginMain {
     }
 
     function apply(wanted) {
+        if (!allowed) {
+            problem = errorText({ "error": "blocked" });
+            return;
+        }
+        const before = chosen;
         plugin.setSetting("chosen", wanted);
-        put();
+        put(() => plugin.setSetting("chosen", before));
     }
 
-    function put() {
+    function put(undo) {
         if (!chosen || !allowed) return;
-        add("apply", false, done => {
+        add("apply", false, finish => {
+            const done = answer => {
+                if (answer && answer.error && undo) undo();
+                finish(answer);
+            };
             const wanted = chosen;
             if (!wanted) {
                 done(null);

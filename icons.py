@@ -26,6 +26,7 @@ ICONS = DATA_HOME / "icons"
 HERE = Path(__file__).resolve().parent
 MARK = ".serpantinum-icons.json"
 MAX_FILE = 400 * 1024 * 1024
+MAX_PICTURE = 16 << 20
 MAX_UNPACKED = 1536 * 1024 * 1024
 MAX_MEMBERS = 400000
 NOT_THEMES = ("default", "hicolor", "locolor")
@@ -738,6 +739,15 @@ def useful(name):
 
 def unpack(path, into):
     import zipfile
+    import zlib
+    try:
+        unpack_all(path, into)
+    except (EOFError, NotImplementedError, RuntimeError, zipfile.BadZipFile, zlib.error, lzma.LZMAError):
+        raise Problem("unknown_file")
+
+
+def unpack_all(path, into):
+    import zipfile
     path, into = Path(path), Path(into)
     into.mkdir(parents=True, exist_ok=True)
     total = count = 0
@@ -746,7 +756,7 @@ def unpack(path, into):
     def place(name, read, size):
         nonlocal total, count
         parts = parts_of(name)
-        if not parts or not useful(parts[-1]):
+        if not parts or not useful(parts[-1]) or size > MAX_PICTURE:
             return
         total += size
         count += 1

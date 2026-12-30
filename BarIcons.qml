@@ -7,7 +7,7 @@ BarFace {
     onClicked: root.togglePopup("icons")
 
     PluginIcon {
-        text: "󰀻"
+        text: "󰠱"
         font.pixelSize: root.s(16)
         color: plugin.theme.text
     }

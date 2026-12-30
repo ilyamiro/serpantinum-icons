@@ -25,7 +25,7 @@ Item {
     PluginIcon {
         anchors.centerIn: parent
         visible: !root.ready
-        text: "󰀻"
+        text: "󰠱"
         font.pixelSize: root.plugin.s(28)
         color: root.plugin.theme.subtext0
     }
