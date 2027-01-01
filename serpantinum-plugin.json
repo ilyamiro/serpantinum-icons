@@ -83,6 +83,9 @@
           "popup": "icons"
         }
       }
+    ],
+    "settingsCards": [
+      { "id": "accent", "page": "bar-modules", "barModule": "icons", "file": "AccentCard.qml" }
     ]
   }
 }

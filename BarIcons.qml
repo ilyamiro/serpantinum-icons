@@ -9,6 +9,6 @@ BarFace {
     PluginIcon {
         text: "󰠱"
         font.pixelSize: root.s(16)
-        color: plugin.theme.text
+        color: plugin.theme.accentColor(plugin.setting("barAccent", "text"))
     }
 }
